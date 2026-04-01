@@ -1,0 +1,14 @@
+app:
+  name: salestracker
+  env: dev
+  http:
+    addr: ":8080"
+    read_header_timeout_secs: 5
+    shutdown_timeout_secs: 10
+    request_timeout_secs: 15
+    write_timeout_secs: 15
+    idle_timeout_secs: 30
+  postgres:
+    dsn: "postgres://postgres:postgres@localhost:5432/salestracker?sslmode=disable"
+    max_pool_size: 10
+    connection_timeout_secs: 5
